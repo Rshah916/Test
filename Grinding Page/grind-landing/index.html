@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grind.</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'instrument': ['"Instrument Serif"', 'serif'],
+                        'sans': ['system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        terracotta: '#D4763E',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#FAFAFA] text-[#1A1A1A] antialiased">
+    <!-- Sticky Nav -->
+    <nav class="fixed top-0 left-0 right-0 bg-[#FAFAFA]/90 backdrop-blur-md z-50 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
+            <a href="#" class="font-instrument text-3xl font-medium tracking-tight">Grind</a>
+            
+            <!-- Desktop Links -->
+            <div class="hidden md:flex gap-8">
+                <a href="#about" class="text-sm font-medium hover:text-terracotta transition-colors">About</a>
+                <a href="#menu" class="text-sm font-medium hover:text-terracotta transition-colors">Menu</a>
+                <a href="#visit" class="text-sm font-medium hover:text-terracotta transition-colors">Visit</a>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 -mr-2 focus:outline-none hover:text-terracotta">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#FAFAFA] border-b border-gray-200 px-6 py-4 space-y-4">
+            <a href="#about" class="block text-lg font-medium hover:text-terracotta transition-colors">About</a>
+            <a href="#menu" class="block text-lg font-medium hover:text-terracotta transition-colors">Menu</a>
+            <a href="#visit" class="block text-lg font-medium hover:text-terracotta transition-colors">Visit</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col justify-center px-6 md:px-12 max-w-7xl mx-auto pt-16">
+        <div class="max-w-4xl">
+            <p class="text-sm md:text-base font-medium tracking-wide uppercase text-gray-500 mb-6">
+                A coffee shop for people who care about details.
+            </p>
+            
+            <h1 class="font-instrument text-[22vw] sm:text-8xl md:text-[10rem] leading-none mb-8 tracking-tight">
+                Grind.
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-600 mb-12 max-w-2xl leading-relaxed">
+                Single-origin coffee. Considered interiors. Free wifi that actually works.
+            </p>
+            
+            <div class="flex flex-wrap items-center gap-6">
+                <a href="#visit" class="inline-flex justify-center items-center px-8 py-4 bg-terracotta text-white rounded-full font-medium transition-colors hover:bg-[#c26530] focus:ring-2 focus:ring-offset-2 focus:ring-terracotta focus:outline-none">
+                    Find us
+                </a>
+                <a href="#menu" class="inline-flex justify-center items-center font-medium text-gray-800 hover:text-terracotta transition-colors underline underline-offset-4 decoration-gray-300 hover:decoration-terracotta">
+                    See the menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-[#F9F8F6]">
+        <div class="px-6 md:px-12 max-w-7xl mx-auto">
+            <h2 class="font-instrument text-5xl mb-12 text-[#2C2420]">Why Grind</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24">
+                <div class="text-lg text-[#5A504B] leading-relaxed">
+                    <p>We believe in coffee that speaks for itself. Our philosophy is simple: source the best single-origin beans ethically, brew them meticulously, and serve them in a space designed for creativity and focus. Whether you're here to work on your next big idea or just to appreciate a perfect pour-over, Grind is built for people who care about the details.</p>
+                </div>
+                <div>
+                    <ul class="space-y-6 text-lg text-[#5A504B]">
+                        <li class="flex items-start">
+                            <span class="text-terracotta mr-4 mt-1 text-xl leading-none">&bull;</span>
+                            <span>Ethically sourced, single-origin beans</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-terracotta mr-4 mt-1 text-xl leading-none">&bull;</span>
+                            <span>Designed for long working sessions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-terracotta mr-4 mt-1 text-xl leading-none">&bull;</span>
+                            <span>Quiet hours, 2pm&ndash;5pm, Mon&ndash;Fri</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-24 px-6 md:px-12 max-w-4xl mx-auto">
+        <h2 class="font-instrument text-5xl mb-16 text-center text-[#2C2420]">The Menu</h2>
+        
+        <div class="space-y-6">
+            <div class="flex items-end">
+                <span class="text-xl text-[#2C2420]">Espresso</span>
+                <span class="flex-grow border-b-2 border-dotted border-[#D5CEC4] mx-4 relative top-[-6px]"></span>
+                <span class="text-xl font-medium text-[#2C2420]">₹180</span>
+            </div>
+            <div class="flex items-end">
+                <span class="text-xl text-[#2C2420]">Flat White</span>
+                <span class="flex-grow border-b-2 border-dotted border-[#D5CEC4] mx-4 relative top-[-6px]"></span>
+                <span class="text-xl font-medium text-[#2C2420]">₹220</span>
+            </div>
+            <div class="flex items-end">
+                <span class="text-xl text-[#2C2420]">Pour Over</span>
+                <span class="flex-grow border-b-2 border-dotted border-[#D5CEC4] mx-4 relative top-[-6px]"></span>
+                <span class="text-xl font-medium text-[#2C2420]">₹280</span>
+            </div>
+            <div class="flex items-end">
+                <span class="text-xl text-[#2C2420]">Cold Brew</span>
+                <span class="flex-grow border-b-2 border-dotted border-[#D5CEC4] mx-4 relative top-[-6px]"></span>
+                <span class="text-xl font-medium text-[#2C2420]">₹240</span>
+            </div>
+            <div class="flex items-end">
+                <span class="text-xl text-[#2C2420]">Matcha Latte</span>
+                <span class="flex-grow border-b-2 border-dotted border-[#D5CEC4] mx-4 relative top-[-6px]"></span>
+                <span class="text-xl font-medium text-[#2C2420]">₹260</span>
+            </div>
+            <div class="flex items-end">
+                <span class="text-xl text-[#2C2420]">Affogato</span>
+                <span class="flex-grow border-b-2 border-dotted border-[#D5CEC4] mx-4 relative top-[-6px]"></span>
+                <span class="text-xl font-medium text-[#2C2420]">₹320</span>
+            </div>
+        </div>
+        
+        <div class="mt-16 text-center">
+            <p class="text-[15px] italic text-[#7A6D65]">Prices include GST. Beans change weekly.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="visit" class="py-24 px-6 md:px-12 max-w-7xl mx-auto border-t border-gray-200">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 items-center">
+            <div>
+                <h2 class="font-instrument text-5xl mb-8 text-[#1A1A1A]">Come find us</h2>
+                <p class="text-xl text-gray-700 mb-8 max-w-md leading-relaxed">
+                    12, Design District, 2nd Floor. Open 8am&ndash;8pm, closed Wednesdays.
+                </p>
+                <div class="flex gap-6">
+                    <a href="#" class="font-medium text-gray-800 hover:text-terracotta transition-colors underline underline-offset-4 decoration-gray-300 hover:decoration-terracotta">Instagram</a>
+                    <a href="#" class="font-medium text-gray-800 hover:text-terracotta transition-colors underline underline-offset-4 decoration-gray-300 hover:decoration-terracotta">Are.na</a>
+                </div>
+            </div>
+            <div class="bg-stone-200 aspect-video rounded-2xl flex items-center justify-center shadow-inner">
+                <span class="text-stone-500 font-medium tracking-widest uppercase">Map</span>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+        
+        var mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(function(link) {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
